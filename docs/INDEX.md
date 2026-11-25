@@ -2,10 +2,11 @@
 
 毎朝の勉強記事のバックアップ。原本はNotionの「勉強記事置き場」。
 
-全 72 件。
+全 73 件。
 
 ## 2026年
 
+- 2026-11-26 [【勉強】Okta Customer Identity Cloud (Auth0) — デバイス（Adaptive MFA の NewDevice 評価・Device Authorization Flow・デバイスのリンク解除）（2026-11-26）](2026/2026-11-26-Okta-Customer-Identity-Cloud-Auth0-デバイス-Adaptive-MFA-の-NewDevice-評価-Device-Authorization-Flow-デバイスのリンク解除.md)
 - 2026-11-25 [【勉強】Ping Identity — デバイストラスト（PingID Device Trust エージェント・MDM 連携・モバイル要件）とデバイスベースのアクセス制御（2026-11-25）](2026/2026-11-25-Ping-Identity-デバイストラスト-PingID-Device-Trust-エージェント-MDM-連携-モバイル要件-とデバイスベースのアクセス制御.md)
 - 2026-11-24 [【勉強】Okta Workforce Identity Cloud — デバイス（登録・管理対象・デバイスアシュアランス）とデバイスベースのアクセス制御（2026-11-24）](2026/2026-11-24-Okta-Workforce-Identity-Cloud-デバイス-登録-管理対象-デバイスアシュアランス-とデバイスベースのアクセス制御.md)
 - 2026-11-23 [【勉強】Microsoft Entra ID — デバイス ID（登録・参加・ハイブリッド参加）とデバイスベースの条件付きアクセス（2026-11-23）](2026/2026-11-23-Microsoft-Entra-ID-デバイス-ID-登録-参加-ハイブリッド参加-とデバイスベースの条件付きアクセス.md)
