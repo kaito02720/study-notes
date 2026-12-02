@@ -2,10 +2,11 @@
 
 毎朝の勉強記事のバックアップ。原本はNotionの「勉強記事置き場」。
 
-全 75 件。
+全 76 件。
 
 ## 2026年
 
+- 2026-12-02 [【勉強】Microsoft Entra ID — セルフサービスパスワードリセット（SSPR・パスワードライトバック・アカウント回復）（2026-12-02）](2026/2026-12-02-Microsoft-Entra-ID-セルフサービスパスワードリセット-SSPR-パスワードライトバック-アカウント回復.md)
 - 2026-12-01 [【勉強】Keeper — デバイスとセッション管理（Manage Sessions・ロック／ログアウト／削除・Stay Logged In・Commander の device-admin-action）（2026-12-01）](2026/2026-12-01-Keeper-デバイスとセッション管理-Manage-Sessions-ロック-ログアウト-削除-Stay-Logged-In-Commander-の-device-admin-action.md)
 - 2026-11-30 [【勉強】IGA（アイデンティティガバナンス＆管理）— デバイスのガバナンス（退職時のトークン失効・端末回収・古いデバイスの棚卸し）（2026-11-30）](2026/2026-11-30-IGA-デバイスのガバナンス-退職時のトークン失効-端末回収-古いデバイスの棚卸し.md)
 - 2026-11-26 [【勉強】Okta Customer Identity Cloud (Auth0) — デバイス（Adaptive MFA の NewDevice 評価・Device Authorization Flow・デバイスのリンク解除）（2026-11-26）](2026/2026-11-26-Okta-Customer-Identity-Cloud-Auth0-デバイス-Adaptive-MFA-の-NewDevice-評価-Device-Authorization-Flow-デバイスのリンク解除.md)
