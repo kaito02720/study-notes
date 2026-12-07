@@ -2,10 +2,11 @@
 
 毎朝の勉強記事のバックアップ。原本はNotionの「勉強記事置き場」。
 
-全 77 件。
+全 78 件。
 
 ## 2026年
 
+- 2026-12-08 [【勉強】Okta Customer Identity Cloud (Auth0) — パスワードリセットとパスワードポリシー（リセットフロー・Flexible Password Policy・Brute-force ブロック解除）（2026-12-08）](2026/2026-12-08-Okta-Customer-Identity-Cloud-Auth0-パスワードリセットとパスワードポリシー-リセットフロー-Flexible-Password-Policy-Brute-force-ブロック解除.md)
 - 2026-12-07 [【勉強】Ping Identity — セルフサービスパスワードリセット（パスワードポリシー・アカウント回復・ロック解除）（2026-12-07）](2026/2026-12-07-Ping-Identity-セルフサービスパスワードリセット-パスワードポリシー-アカウント回復-ロック解除.md)
 - 2026-12-02 [【勉強】Microsoft Entra ID — セルフサービスパスワードリセット（SSPR・パスワードライトバック・アカウント回復）（2026-12-02）](2026/2026-12-02-Microsoft-Entra-ID-セルフサービスパスワードリセット-SSPR-パスワードライトバック-アカウント回復.md)
 - 2026-12-01 [【勉強】Keeper — デバイスとセッション管理（Manage Sessions・ロック／ログアウト／削除・Stay Logged In・Commander の device-admin-action）（2026-12-01）](2026/2026-12-01-Keeper-デバイスとセッション管理-Manage-Sessions-ロック-ログアウト-削除-Stay-Logged-In-Commander-の-device-admin-action.md)
