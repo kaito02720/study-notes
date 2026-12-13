@@ -2,10 +2,11 @@
 
 毎朝の勉強記事のバックアップ。原本はNotionの「勉強記事置き場」。
 
-全 80 件。
+全 81 件。
 
 ## 2026年
 
+- 2026-12-14 [【勉強】Okta Workforce Identity Cloud — ワークロード ID（API トークンとサービスアプリ・private_key_jwt・DPoP）（2026-12-14）](2026/2026-12-14-Okta-Workforce-Identity-Cloud-ワークロード-ID-API-トークンとサービスアプリ-private_key_jwt-DPoP.md)
 - 2026-12-10 [【勉強】Keeper — マスターパスワードのリセットとアカウント回復（リカバリーフレーズ・マスターパスワードポリシー・アカウント転送）（2026-12-10）](2026/2026-12-10-Keeper-マスターパスワードのリセットとアカウント回復-リカバリーフレーズ-マスターパスワードポリシー-アカウント転送.md)
 - 2026-12-09 [【勉強】IGA（アイデンティティガバナンス＆管理）— パスワード管理（SailPoint ISC：パスワードポリシー・同期グループ・セルフサービスリセット）（2026-12-09）](2026/2026-12-09-IGA-パスワード管理-SailPoint-ISC-パスワードポリシー-同期グループ-セルフサービスリセット.md)
 - 2026-12-08 [【勉強】Okta Customer Identity Cloud (Auth0) — パスワードリセットとパスワードポリシー（リセットフロー・Flexible Password Policy・Brute-force ブロック解除）（2026-12-08）](2026/2026-12-08-Okta-Customer-Identity-Cloud-Auth0-パスワードリセットとパスワードポリシー-リセットフロー-Flexible-Password-Policy-Brute-force-ブロック解除.md)
