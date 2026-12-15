@@ -2,10 +2,11 @@
 
 毎朝の勉強記事のバックアップ。原本はNotionの「勉強記事置き場」。
 
-全 82 件。
+全 83 件。
 
 ## 2026年
 
+- 2026-12-16 [【勉強】Okta Customer Identity Cloud (Auth0) — ワークロード ID（M2M アプリ・クライアントグラント・Private Key JWT・credentials-exchange）（2026-12-16）](2026/2026-12-16-Okta-Customer-Identity-Cloud-Auth0-ワークロード-ID-M2M-アプリ-クライアントグラント-Private-Key-JWT-credentials-exchange.md)
 - 2026-12-15 [【勉強】Ping Identity — ワークロード ID（Worker アプリ・ロール割り当て・シークレットローテーション・PRIVATE_KEY_JWT）（2026-12-15）](2026/2026-12-15-Ping-Identity-ワークロード-ID-Worker-アプリ-ロール割り当て-シークレットローテーション-PRIVATE_KEY_JWT.md)
 - 2026-12-14 [【勉強】Okta Workforce Identity Cloud — ワークロード ID（API トークンとサービスアプリ・private_key_jwt・DPoP）（2026-12-14）](2026/2026-12-14-Okta-Workforce-Identity-Cloud-ワークロード-ID-API-トークンとサービスアプリ-private_key_jwt-DPoP.md)
 - 2026-12-10 [【勉強】Keeper — マスターパスワードのリセットとアカウント回復（リカバリーフレーズ・マスターパスワードポリシー・アカウント転送）（2026-12-10）](2026/2026-12-10-Keeper-マスターパスワードのリセットとアカウント回復-リカバリーフレーズ-マスターパスワードポリシー-アカウント転送.md)
