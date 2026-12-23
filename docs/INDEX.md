@@ -2,10 +2,11 @@
 
 毎朝の勉強記事のバックアップ。原本はNotionの「勉強記事置き場」。
 
-全 88 件。
+全 89 件。
 
 ## 2026年
 
+- 2026-12-24 [【勉強】Okta Customer Identity Cloud (Auth0) — セッション管理（アイドル／絶対タイムアウト・非永続セッション・max_age・セッション失効）（2026-12-24）](2026/2026-12-24-Okta-Customer-Identity-Cloud-Auth0-セッション管理-アイドル-絶対タイムアウト-非永続セッション-max_age-セッション失効.md)
 - 2026-12-23 [【勉強】Ping Identity — セッション管理（SSO セッション・アイドルタイムアウト・Last sign-on older than・セッション失効）（2026-12-23）](2026/2026-12-23-Ping-Identity-セッション管理-SSO-セッション-アイドルタイムアウト-Last-sign-on-older-than-セッション失効.md)
 - 2026-12-22 [【勉強】Okta Workforce Identity Cloud — セッション管理（グローバルセッション・再認証の頻度・Keep me signed in・セッション失効）（2026-12-22）](2026/2026-12-22-Okta-Workforce-Identity-Cloud-セッション管理-グローバルセッション-再認証の頻度-Keep-me-signed-in-セッション失効.md)
 - 2026-12-21 [【勉強】Microsoft Entra ID — セッション管理とトークンの有効期間（サインイン頻度・永続的ブラウザーセッション・継続的アクセス評価（CAE））（2026-12-21）](2026/2026-12-21-Microsoft-Entra-ID-セッション管理とトークンの有効期間-サインイン頻度-永続的ブラウザーセッション-継続的アクセス評価-CAE.md)
